@@ -1,3 +1,4 @@
+import Link from "next/link";
 
 
 export default function Home() {
@@ -13,8 +14,12 @@ export default function Home() {
           Search by title, category, tags, and curate your favorite AI workflows.
         </p>
         <div className="flex gap-4">
+          <Link href={'/prompts'}>
           <button className="bg-orange-950 text-orange-300 px-5 py-2 rounded-full border-2 border-orange-300 hover:text-orange-950 hover:bg-orange-300 transition">Browse Prompt</button>
+          </Link>
+          <Link href={'/prompts/add'}>
           <button className="bg-orange-950 text-orange-300 px-5 py-2 rounded-full border-2 border-orange-300 hover:text-orange-950 hover:bg-orange-300 transition">Add Prompt</button>
+          </Link>
         </div>
       </div>
       <div className="bg-orange-200 p-10 rounded-2xl">

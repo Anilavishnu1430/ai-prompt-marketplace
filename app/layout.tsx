@@ -31,7 +31,7 @@ export default function RootLayout({
             </Link>
             <Link href={'/prompts/add'}>
             <button className="bg-orange-950 text-orange-300 px-5 py-2 rounded-full border-2 border-orange-300 hover:text-orange-950 hover:bg-orange-300 transition">
-              Your Prompts
+              Add Prompts
             </button>
             </Link>
           </div>
@@ -39,7 +39,7 @@ export default function RootLayout({
 
 
         {children}
-        <footer className="bg-orange-200 w-full h-15">
+        <footer className="bg-orange-200 text-orange-950 w-full h-15">
           <p className="text-center mt-5">All rights Reserved Under @aipromptmarketplace.com - 2026</p>
         </footer>
       </body>
